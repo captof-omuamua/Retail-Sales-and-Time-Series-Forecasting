@@ -2,7 +2,13 @@
 
 [![Retail checks](https://github.com/captof-omuamua/Retail-Sales-and-Time-Series-Forecasting/actions/workflows/retail-checks.yml/badge.svg)](https://github.com/captof-omuamua/Retail-Sales-and-Time-Series-Forecasting/actions/workflows/retail-checks.yml)
 
-We reran the retail forecasting code with improvements to error calculation, chronological validation, baseline comparison, and submission alignment.
+Forecasts weekly sales for 45 Walmart stores and their departments. On a 39-week holdout that no model saw during selection, a Random Forest cut weighted error by **11%** against a seasonal baseline (WMAE 1,607 vs 1,806) and by about **50%** against a last-observed baseline.
+
+**Python · pandas · scikit-learn · pytest · GitHub Actions**
+
+- Chronological validation: two development folds for model selection, then one final holdout scored once.
+- The winning method is fixed in `selection.json` before the holdout is scored.
+- Regression tests and a full notebook run on synthetic data execute automatically whenever code changes.
 
 | Method | Pooled development WMAE | Final holdout WMAE |
 | --- | ---: | ---: |

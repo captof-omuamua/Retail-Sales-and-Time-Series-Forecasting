@@ -48,8 +48,7 @@ features and stores were byte-identical to files retrieved from a second pinned
 mirror. The [source manifest](source_manifest.json) records actual source URLs,
 commits, file sizes and SHA-256 hashes. Authenticated official-file checksums were
 not available: this is structurally audited public-mirror data, and agreement
-between mirrors cannot establish official authenticity. The observed bugs and
-withdrawn historical claims do not establish deliberate fabrication.
+between mirrors cannot establish official authenticity.
 
 The final Feb–Oct period contains Super Bowl and Labor Day holiday weeks
 (2012-02-10 and 2012-09-07), but **no Thanksgiving or Christmas**. The external
